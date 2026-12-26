@@ -1,0 +1,1 @@
+import{r}from"./rolldown-runtime-BLXQ4ufn.js";import{Ut as t,Vt as n,Wt as e,dt as i,ut as a}from"./main-BVRVacP9.js";var o=r(e(),1);function s(){let{id:r=``}=t(),{hash:e}=n(),[s]=o.useState(()=>e.slice(1)||([...i.get(),...a.get()].find(t=>t.id===r)?.token??``));return{id:r,token:s}}export{s as t};
